@@ -5,11 +5,28 @@
   <title>GameWiki | Foro</title>
   <link rel="stylesheet" href="styles.css">
 </head>
+<script>
+function agregarComentario(boton) {
+  const contenedor = boton.parentElement;
+
+  const input = contenedor.querySelector(".input-comentario");
+  const lista = contenedor.querySelector(".lista-comentarios");
+
+  if (input.value.trim() === "") return;
+
+  const nuevoComentario = document.createElement("li");
+  nuevoComentario.textContent = input.value;
+
+  lista.appendChild(nuevoComentario);
+
+  input.value = "";
+}
+</script>
 <body>
  
 <header>
   <nav>
-    <h1>🎮 GameWiki</h1>
+    <h1> GameWiki</h1>
     <ul>
       <li><a href="index.html">Inicio</a></li>
       <li><a href="wiki.html">Wiki</a></li>
@@ -19,25 +36,46 @@
   </nav>
 </header>
  
-<section class="card-grid">
+  <section class="card-grid">
+
   <div class="card">
     <h3>¿Cuál es tu juego favorito?</h3>
-    <p>Abierto por: Usuario123 · 15 respuestas</p>
+    <p>Abierto por: DiGrefg · 15 respuestas</p>
+
+    <div class="comentarios">
+      <ul class="lista-comentarios"></ul>
+      <input type="text" class="input-comentario" placeholder="Escribe un comentario...">
+      <button onclick="agregarComentario(this)">Enviar</button>
+    </div>
   </div>
- 
+
   <div class="card">
     <h3>Ayuda con Elden Ring</h3>
     <p>Abierto por: GamerPro · 8 respuestas</p>
+
+    <div class="comentarios">
+      <ul class="lista-comentarios"></ul>
+      <input type="text" class="input-comentario" placeholder="Escribe un comentario...">
+      <button onclick="agregarComentario(this)">Enviar</button>
+    </div>
   </div>
- 
+
   <div class="card">
-    <h3>Mejores juegos de 2025</h3>
-    <p>Abierto por: Admin · 22 respuestas</p>
+    <h3>¿Mejores juegos de 2025?</h3>
+    <p>Abierto por: Vegeta777 · 22 respuestas</p>
+
+    <div class="comentarios">
+      <ul class="lista-comentarios"></ul>
+      <input type="text" class="input-comentario" placeholder="Escribe un comentario...">
+      <button onclick="agregarComentario(this)">Enviar</button>
+    </div>
   </div>
+
+</section>
 </section>
  
 <footer>
-  <p>Foro GameWiki · Respeta las normas</p>
+  <p>Foro GameWiki ·</p>
 </footer>
 <link rel="stylesheet" href="Index.css">
  

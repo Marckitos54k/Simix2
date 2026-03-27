@@ -56,9 +56,6 @@ nav a {
   transition: color 0.3s;
 }
  
-nav a:hover {
-  color: var(--secondary);
-}
  
 /* ===== HERO ===== */
 .hero {
@@ -115,11 +112,6 @@ nav a:hover {
   transition: transform 0.3s, box-shadow 0.3s;
 }
  
-.card:hover {
-  transform: translateY(-6px);
-  box-shadow: 0 20px 40px rgba(0,0,0,0.45);
-}
- 
 .card h3 {
   margin-bottom: 0.5rem;
   color: var(--secondary);
@@ -162,12 +154,7 @@ footer {
   margin-bottom: 0.8rem;
 }
 
-.card img {
-  transition: transform 0.3s;
-}
 
-.card:hover img {
-  transform: scale(1.05);
 }
 
 .featured-game img {
@@ -180,7 +167,37 @@ footer {
   transition: transform 0.3s, box-shadow 0.3s;
 }
 
-.featured-game img:hover {
-  transform: scale(1.05);
-  box-shadow: 0 15px 30px rgba(0,0,0,0.5);
+
+
+.comentarios {
+  margin-top: 1rem;
+}
+
+.comentarios ul {
+  list-style: none;
+  margin-bottom: 0.5rem;
+}
+
+.comentarios li {
+  background: #2a2a2f;
+  padding: 0.5rem;
+  border-radius: 6px;
+  margin-bottom: 0.3rem;
+}
+
+.comentarios input {
+  width: 100%;
+  padding: 0.5rem;
+  margin-top: 0.5rem;
+  border-radius: 6px;
+  border: none;
+}
+
+.comentarios button {
+  margin-top: 0.5rem;
+  padding: 0.5rem;
+  background: var(--primary);
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
 }
